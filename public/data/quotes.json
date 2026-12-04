@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-04T08:58:09.664224+00:00",
+  "updated": "2026-12-04T21:46:27.763637+00:00",
   "source": "Yahoo Finance via yfinance (free/no API key)",
   "cost": "No paid API/service used",
   "quotes": {
     "TXN": {
-      "price": 294.63,
-      "change": 10.37,
-      "change_pct": 3.65,
-      "prev_close": 284.26,
+      "price": 282.19,
+      "change": -12.77,
+      "change_pct": -4.33,
+      "prev_close": 294.96,
       "high_52w": 334.03,
       "low_52w": 173.44,
-      "market_cap_bn": 269.22,
-      "volume": 5569100
+      "market_cap_bn": 257.86,
+      "volume": 6548138
     },
     "ON": {
-      "price": 71.55,
-      "change": 2.55,
-      "change_pct": 3.7,
-      "prev_close": 69.0,
+      "price": 66.39,
+      "change": -5.01,
+      "change_pct": -7.02,
+      "prev_close": 71.4,
       "high_52w": 134.92,
       "low_52w": 53.1,
-      "market_cap_bn": 27.85,
-      "volume": 8844000
+      "market_cap_bn": 25.84,
+      "volume": 12157324
     },
     "MCHP": {
-      "price": 66.84,
-      "change": 5.98,
-      "change_pct": 9.83,
-      "prev_close": 60.86,
+      "price": 62.5,
+      "change": -4.59,
+      "change_pct": -6.84,
+      "prev_close": 67.09,
       "high_52w": 105.91,
       "low_52w": 53.42,
-      "market_cap_bn": 36.38,
-      "volume": 15124300
+      "market_cap_bn": 34.01,
+      "volume": 15280373
     },
     "IFX.DE": {
-      "price": 46.38,
-      "change": -1.54,
-      "change_pct": -3.21,
+      "price": 47.03,
+      "change": -0.89,
+      "change_pct": -1.86,
       "prev_close": 47.92,
       "high_52w": 88.83,
       "low_52w": 34.8,
-      "market_cap_bn": 60.32,
-      "volume": 551095
+      "market_cap_bn": 61.17,
+      "volume": 3813040
     },
     "ALGM": {
-      "price": 33.57,
-      "change": 2.02,
-      "change_pct": 6.4,
-      "prev_close": 31.55,
+      "price": 30.66,
+      "change": -2.86,
+      "change_pct": -8.53,
+      "prev_close": 33.52,
       "high_52w": 71.77,
       "low_52w": 25.03,
-      "market_cap_bn": 6.26,
-      "volume": 2831700
+      "market_cap_bn": 5.72,
+      "volume": 2544014
     },
     "RRX": {
-      "price": 170.01,
-      "change": 3.82,
-      "change_pct": 2.3,
-      "prev_close": 166.19,
+      "price": 164.56,
+      "change": -5.45,
+      "change_pct": -3.21,
+      "prev_close": 170.01,
       "high_52w": 247.8,
       "low_52w": 139.41,
-      "market_cap_bn": 11.32,
-      "volume": 1023600
+      "market_cap_bn": 10.96,
+      "volume": 895748
     },
     "6324.T": {
       "price": 4312.0,
@@ -124,14 +124,14 @@
       "volume": 3776800
     },
     "ABBN.SW": {
-      "price": 70.18,
-      "change": -1.6,
-      "change_pct": -2.23,
+      "price": 70.52,
+      "change": -1.26,
+      "change_pct": -1.76,
       "prev_close": 71.78,
       "high_52w": 89.14,
       "low_52w": 57.0,
-      "market_cap_bn": 126.6,
-      "volume": 435038
+      "market_cap_bn": 127.17,
+      "volume": 2690913
     },
     "3037.TW": {
       "price": 788.0,
@@ -139,9 +139,9 @@
       "change_pct": -4.37,
       "prev_close": 824.0,
       "high_52w": 1420.0,
-      "low_52w": 201.5,
+      "low_52w": 204.5,
       "market_cap_bn": 1294.66,
-      "volume": 38426777
+      "volume": 37489221
     }
   }
 }
